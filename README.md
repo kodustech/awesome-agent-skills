@@ -143,6 +143,7 @@ This allows agents to stay fast and focused, while still executing tasks with re
 | [auditing-access-control](https://github.com/jeremylongshore/claude-code-plugins-plus-skills/tree/main/plugins/security/access-control-auditor/skills/auditing-access-control) | Audit access control implementations for security vulnerabilities and misconfigurations. Use when reviewing authentication and authorization. Trigger with 'audit access control', 'check permissions', or 'validate authorization'. |
 | [authsome](https://github.com/agentrhq/authsome/tree/main/skills/authsome) | Local credential broker for AI agents. Log in once via OAuth2 or API key, encrypted vault stores credentials, local proxy injects them at request time so agents never touch raw secrets. 45 providers bundled (GitHub, Google, OpenAI, Linear, Slack, Notion, Resend, Stripe, ...). Trigger with phrases like 'log in to github', 'connect to slack', 'set up linear credentials'. |
 | [llvm-obfuscation](https://github.com/gmh5225/awesome-llvm-security/tree/main/.claude/skills/llvm-obfuscation) | Expertise in LLVM-based code obfuscation techniques including OLLVM, control flow flattening, string encryption, virtualization, and anti-analysis methods. Use this skill when working on code protection, anti-reverse engineering, or implementing custom obfuscation passes. |
+| [velma-detect-skill](https://github.com/modulate-ai/velma-skills/tree/main/velma-detect-skill) | Detect AI-generated voices and music, redact PII from audio and transcribe calls through the Velma API. |
 
 ---
 
