@@ -172,6 +172,8 @@ This allows agents to stay fast and focused, while still executing tasks with re
 | [web-test-wallet-sign](https://github.com/automata-network/agent-skills/tree/main/web-test-wallet-sign) | Handle MetaMask signature and transaction popups during Web3 DApp testing - approve signatures, send transactions, call contracts. Detects popup type and handles gas errors. |
 | [web-test-wallet-setup](https://github.com/automata-network/agent-skills/tree/main/web-test-wallet-setup) | Set up MetaMask wallet extension for Web3 DApp testing - download extension, import wallet from private key. Run at test start if tests/config.yaml has web3.enabled=true. |
 
+| [imba-agent](https://github.com/IMBAwallet/agent-mcp/tree/main/skills/imba-agent) | Ed25519 prepaid spend-only skill and companion MCP servers (`npx skills add IMBAwallet/agent-mcp --skill imba-agent`) for issuing virtual Visa/Mastercard cards, travel eSIMs (150+ countries), and 20,000+ gift cards with zero crypto-withdrawal endpoints. |
+
 ---
 
 ### Infrastructure
