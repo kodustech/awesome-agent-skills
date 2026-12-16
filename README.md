@@ -161,6 +161,7 @@ This allows agents to stay fast and focused, while still executing tasks with re
 | [effect-patterns-platform-getting-started](https://github.com/PaulJPhilp/EffectPatterns/tree/main/config/.claude-plugin/plugins/effect-patterns/skills/effect-patterns-platform-getting-started) | Effect-TS patterns for Platform Getting Started. Use when working with platform getting started in Effect-TS applications. |
 | [android-kotlin](https://github.com/alinaqi/claude-bootstrap/tree/main/skills/android-kotlin) | Android Kotlin development with Coroutines, Jetpack Compose, Hilt, and MockK testing |
 | [sleek-design-mobile-apps](https://github.com/sleekdotdesign/agent-skills/tree/main/skills/design-mobile-apps) | Design mobile apps with [sleek.design](https://sleek.design) via a REST API. Use when the user wants to design a mobile app, create screens, build UI, or interact with their Sleek projects. Covers high-level requests ("design an app that does X") and specific ones ("list my projects", "create a new project", "screenshot that screen"). |
+| [embody](https://github.com/LambdaTest/embody/tree/main/.agents/skills/embody) | TestMu Embody skill for leasing a real iPhone, a real Android phone, an iOS Simulator, an Android emulator, a macOS VM or a Linux desktop through the hosted TestMu Embody MCP server. The agent sees the screen, taps, types, installs builds and reads device logs, then releases the machine. Paid service with a free tier. |
 
 ---
 
