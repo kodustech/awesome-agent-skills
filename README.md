@@ -302,6 +302,7 @@ This allows agents to stay fast and focused, while still executing tasks with re
 | [youtube-transcript-skills](https://github.com/tubeagentkit/youtube-transcript-skills) | Fetch YouTube transcripts, search videos/channels, browse channels, and extract playlists via getyoutubetranscript.com's free-tier API, no Google Cloud API key or yt-dlp needed. Also available as an MCP server (API key or OAuth 2.1). MIT. |
 
 ---
+| [skillmd-lint-action](https://github.com/Mine-FNL/skillmd-lint-action) | GitHub Action that lints every SKILL.md in a repository against the open Agent Skills spec and fails the job when an error rule fires. |
 
 ### Code Review
 
