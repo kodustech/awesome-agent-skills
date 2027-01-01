@@ -267,9 +267,10 @@ This allows agents to stay fast and focused, while still executing tasks with re
 | [senior-backend](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/development/senior-backend) | Comprehensive backend development skill for building scalable backend systems using NodeJS, Express, Go, Python, Postgres, GraphQL, REST APIs. Includes API scaffolding, database optimization, security implementation, and performance tuning. Use when designing APIs, optimizing database queries, implementing business logic, handling authentication/authorization, or reviewing backend code. |
 | [senior-architect](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/development/senior-architect) | Comprehensive software architecture skill for designing scalable, maintainable systems using ReactJS, NextJS, NodeJS, Express, React Native, Swift, Kotlin, Flutter, Postgres, GraphQL, Go, Python. Includes architecture diagram generation, system design patterns, tech stack decision frameworks, and dependency analysis. Use when designing system architecture, making technical decisions, creating architecture diagrams, evaluating trade-offs, or defining integration patterns. |
 | [ray-train](https://github.com/davila7/claude-code-templates/tree/main/cli-tool/components/skills/ai-research/distributed-training-ray-train) | Distributed training orchestration across clusters. Scales PyTorch/TensorFlow/HuggingFace from laptop to 1000s of nodes. Built-in hyperparameter tuning with Ray Tune, fault tolerance, elastic scaling. Use when training massive models across multiple machines or running distributed hyperparameter sweeps. |
+| [kernelgen-flagos](https://github.com/flagos-ai/skills/tree/main/skills/kernelgen-flagos) | Route GPU/Triton operator generation and optimization to FlagGems, vLLM, or general workflows via the KernelGen MCP service. Use when generating or optimizing GPU kernels (requires KernelGen MCP). |
+| [perf-test-flagos](https://github.com/flagos-ai/skills/tree/main/skills/perf-test-flagos) | Benchmark deployed model throughput, latency, TTFT, and TPOT across five workload profiles. Use when evaluating model serving performance on FlagOS-supported accelerators. |
 
 ---
-
 ### Tooling
 
 | Skill | Description |
